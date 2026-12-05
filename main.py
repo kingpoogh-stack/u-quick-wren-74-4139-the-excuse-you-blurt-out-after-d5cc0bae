@@ -8,7 +8,7 @@ line of text to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 
 import os
 
-EXCUSE = "Relax, we have a replica. It's replicating the drop as we speak."
+EXCUSE = "Relax, we have a replica. It's replicating the drop — the lag was our only backup."
 
 
 def main() -> None:
